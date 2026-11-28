@@ -3,9 +3,9 @@ import streamlit as st
 from google import genai
 from google.genai import types
 
-st.set_page_config(page_title="Consultas de Titulación - Arequipa", page_icon="🏠")
+st.set_page_config(page_title="Consultas de Titulación - Chiguata, Arequipa", page_icon="🏠")
 st.title("🏠 Asistente de Titulación de Inmuebles")
-st.caption("Orientación informativa basada en el TUPA distrital. No reemplaza asesoría legal ni catastral.")
+st.caption("Orientación informativa basada en el TUPA distrital del distrito de chiguata. No reemplaza asesoría legal ni catastral.")
 
 api_key = st.secrets.get("GEMINI_API_KEY") or os.getenv("GEMINI_API_KEY")
 if not api_key:
